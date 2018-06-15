@@ -1,1 +1,1 @@
-Welcome a Corregedoria CBMMG!
+Bem vindo a Corregedoria CBMMG!
