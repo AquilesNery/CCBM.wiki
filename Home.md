@@ -1,1 +1,1 @@
-Welcome to the CCBM wiki!
+Welcome a Corregedoria CBMMG!
